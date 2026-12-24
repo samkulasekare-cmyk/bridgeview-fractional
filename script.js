@@ -1,6 +1,6 @@
 {
 // Site settings: add the email address and phone number here.
-const FIRM='Bridgeview Fractional Finance', EMAIL='info@bridgeviewaccounting.com', PHONE='672-896-2211';
+const FIRM='Bridgeview Fractional Finance', EMAIL='info@bridgeviewfractional.com', PHONE='672-896-2211';
 
 const $=i=>document.getElementById(i), usd=n=>'$'+Math.round(n).toLocaleString('en-US');
 
